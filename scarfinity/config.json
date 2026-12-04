@@ -1,0 +1,3 @@
+{
+	"ads": {"grace_play_sec": 480, "min_progress": 4, "min_interval_sec": 240, "max_per_hour": 4, "after_rewarded_sec": 120}
+}
