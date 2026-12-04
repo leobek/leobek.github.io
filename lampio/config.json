@@ -1,0 +1,5 @@
+{
+	"ads": {"grace_wins": 9, "wins_between": 3, "min_interval_sec": 120, "max_per_hour": 4},
+	"lumens_video": 40,
+	"hint_price": 60
+}
